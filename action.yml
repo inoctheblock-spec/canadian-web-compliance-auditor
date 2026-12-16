@@ -1,0 +1,17 @@
+name: "ShieldCA Canadian Web Compliance Auditor"
+description: "Audit HTML files or URLs against Ontario AODA (WCAG 2.0 AA), Quebec Law 25, PIPEDA & CASL rules."
+author: "Roman Sydor"
+inputs:
+  target:
+    description: "Path to HTML file or live https:// URL to audit"
+    required: true
+  fail-under:
+    description: "Minimum compliance score (0-100) before failing CI"
+    required: false
+    default: "80"
+runs:
+  using: "composite"
+  steps:
+    - name: Run ShieldCA Compliance Audit
+      shell: bash
+      run: node "${{ github.action_path }}/bin/shieldca.mjs" "${{ inputs.target }}" --fail-under "${{ inputs.fail-under }}"

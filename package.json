@@ -1,0 +1,36 @@
+{
+  "name": "canadian-web-compliance-auditor",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & GitHub Action auditing websites for Ontario AODA (WCAG 2.0 AA), Quebec Law 25, PIPEDA & CASL compliance.",
+  "type": "module",
+  "bin": {
+    "shieldca": "./bin/shieldca.mjs",
+    "shieldca-pack": "./bin/generate-pack.mjs"
+  },
+  "exports": {
+    ".": "./bin/shieldca.mjs",
+    "./pack": "./bin/generate-pack.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/shieldca.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "aoda",
+    "wcag",
+    "accessibility",
+    "law-25",
+    "pipeda",
+    "casl",
+    "canada",
+    "github-action"
+  ],
+  "homepage": "https://xw1gv1r6a7k32z1tqzr8hmcnai.mausbot.page/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/inoctheblock-spec/canadian-web-compliance-auditor.git"
+  },
+  "license": "MIT"
+}
